@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="./Electricitybill.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <div class="header">
+            Electricity Bill Calculator
+        </div>
+
+        <div class="section">
+
+            <h2>2500030522 - Chandraja</h2>
+            <h3>Current Tariff Slabs</h3>
+
+            <table>
+                <tr>
+                    <th>Units</th>
+                    <th>Rate per Unit</th>
+                </tr>
+                <tr>
+                    <td>0 - 100</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>101 - 200</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>201 and above</td>
+                    <td>10</td>
+                </tr>
+            </table>
+
+            <label class="units-label">Enter Units Consumed:</label>
+            <input type="number" id="units" placeholder="Enter units">
+
+            <button onclick="calculateBill()">Calculate</button>
+
+            <h2 id="result"></h2>
+
+        </div>
+
+    </div>
+
+    <script src="./Electricitybill.js"></script>
+
+</body>
+</html>

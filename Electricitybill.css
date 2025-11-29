@@ -1,0 +1,135 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #9ad0f5, #c7b8f7);
+  padding: 20px;
+}
+
+/* Main app container */
+.main-container {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Header box */
+.header {
+  background: #4c6ef5;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Inner content */
+.section {
+  margin-top: 20px;
+}
+
+/* User details */
+.section h2 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+}
+.section h3 {
+  font-size: 18px;
+  color: #4c6ef5;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Table design */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #eaf1ff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+table th {
+  background: #4c6ef5;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border-right: 2px solid white;
+}
+
+table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #d6d6d6;
+  font-size: 15px;
+}
+
+/* Input label */
+.units-label {
+  font-size: 17px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Input box */
+#units {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #4c6ef5;
+  margin-bottom: 15px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4c6ef5;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #3b53c7;
+}
+
+/* Result box */
+#result {
+  margin-top: 18px;
+  padding: 25px;             /* Increased padding */
+  font-size: 20px;           /* Bigger text */
+  font-weight: normal;
+  color: #1a237e;
+  background: #e2e6ff;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #4c6ef5;
+
+  /* New additions */
+  min-height: 80px;          /* Makes the box tall */
+  display: flex;
+  justify-content: center;
+  align-items: center;       /* Center the text inside */
+}
